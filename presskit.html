@@ -55,6 +55,35 @@ img {
     max-width: 100%;
 }
 
+/* Create two equal columns that sits next to each other */
+.column {
+	flex: 40%;
+  	max-width: 40%;
+  	padding: 0 4px;
+}
+
+.column img {
+  	margin-top: 8px;
+  	vertical-align: middle;
+  	width: 100%;
+}
+
+/* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 800px) {
+  .column {
+    	flex: 100%;
+    	max-width: 100%;
+  }
+}
+
+.video {
+}
+
+.art {
+	flex: 100%;
+    	max-width: 650px;
+}
+
 </style>
 
 <!-- head
